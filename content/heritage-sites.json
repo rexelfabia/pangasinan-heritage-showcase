@@ -1,0 +1,99 @@
+[
+  {
+    "slug": "hundred-islands",
+    "name": "Hundred Islands National Park",
+    "town": "Alaminos City",
+    "category": "Nature",
+    "featured": true,
+    "summary": "A scatter of over a hundred limestone islets in the Lingayen Gulf, made for island hopping, snorkeling and sunset views.",
+    "description": "The Hundred Islands are a group of small limestone islands off the coast of Alaminos City, protected as a national park since 1940. Visitors hire boats from Lucap Wharf to hop between the islands, swim at sandy coves, explore caves and climb viewpoints that look out over the gulf.",
+    "image": "/images/hundred-islands.svg",
+    "imageAlt": "Illustration of green limestone islets rising from a turquoise sea under a setting sun",
+    "highlights": ["Island hopping from Lucap Wharf", "Governor's Island viewpoint", "Snorkeling and cave exploring"],
+    "bestTime": "November to May (dry season)"
+  },
+  {
+    "slug": "cape-bolinao-lighthouse",
+    "name": "Cape Bolinao Lighthouse",
+    "town": "Bolinao",
+    "category": "Landmark",
+    "summary": "A historic American-era lighthouse on a hilltop above the West Philippine Sea, first lit in 1905.",
+    "description": "Standing on a hill at the western tip of Pangasinan, the Cape Bolinao Lighthouse has guided ships along the coast for more than a century. It is one of the tallest lighthouses in the Philippines, and the climb to its grounds rewards visitors with wide views of the sea and the Bolinao coastline.",
+    "image": "/images/bolinao-lighthouse.svg",
+    "imageAlt": "Illustration of a white lighthouse on a green hill beside the sea",
+    "highlights": ["Century-old lighthouse tower", "Panoramic sea views", "Sunset photography spot"],
+    "bestTime": "Late afternoon for the sunset"
+  },
+  {
+    "slug": "balungao-hot-spring",
+    "name": "Balungao Hot Spring",
+    "town": "Balungao",
+    "category": "Wellness",
+    "summary": "Natural hot spring pools at the foot of Mount Balungao, popular with families for relaxing soaks.",
+    "description": "The Balungao Hot Spring Resort is fed by natural hot springs at the base of Mount Balungao in eastern Pangasinan. Its pools range from warm to hot, and the resort also offers picnic cottages and adventure activities, making it a favorite weekend stop for families.",
+    "image": "/images/balungao-hot-spring.svg",
+    "imageAlt": "Illustration of steaming spring pools at the foot of a green mountain",
+    "highlights": ["Natural hot and warm pools", "View of Mount Balungao", "Family picnic cottages"],
+    "bestTime": "Year-round; cool mornings are best"
+  },
+  {
+    "slug": "manaoag-basilica",
+    "name": "Minor Basilica of Our Lady of Manaoag",
+    "town": "Manaoag",
+    "category": "Faith",
+    "summary": "One of the most visited pilgrimage churches in the Philippines, home to the image of Our Lady of the Rosary.",
+    "description": "The Minor Basilica of Our Lady of the Rosary of Manaoag draws pilgrims from across the country throughout the year. Visitors come to pray before the centuries-old image of the Virgin, light candles, and visit the church museum and gardens.",
+    "image": "/images/manaoag-basilica.svg",
+    "imageAlt": "Illustration of a cream-colored church facade with a bell tower",
+    "highlights": ["Image of Our Lady of the Rosary", "Candle gallery", "Church museum"],
+    "bestTime": "Weekdays to avoid the weekend crowds"
+  },
+  {
+    "slug": "provincial-capitol",
+    "name": "Pangasinan Provincial Capitol",
+    "town": "Lingayen",
+    "category": "Landmark",
+    "summary": "A grand neoclassical capitol building facing Lingayen Gulf, lit up beautifully at night.",
+    "description": "The Pangasinan Provincial Capitol in Lingayen is an American-era neoclassical building that was rebuilt after the Second World War. Its wide lawns and the nearby Lingayen Beach make the capitol complex a gathering place for festivals and evening walks.",
+    "image": "/images/provincial-capitol.svg",
+    "imageAlt": "Illustration of a white neoclassical capitol building with columns and a dome",
+    "highlights": ["Neoclassical architecture", "Capitol grounds and park", "Walk to Lingayen Beach"],
+    "bestTime": "Early evening when the building is lit"
+  },
+  {
+    "slug": "bolinao-falls",
+    "name": "Bolinao Falls",
+    "town": "Bolinao",
+    "category": "Nature",
+    "summary": "Turquoise pools and cascading falls hidden in the countryside, ideal for a cool swim.",
+    "description": "Bolinao Falls is a series of waterfalls that drop into clear turquoise pools surrounded by forest. Visitors swim, jump from the rocks into the deep basin and relax in the shade of the trees.",
+    "image": "/images/bolinao-falls.svg",
+    "imageAlt": "Illustration of a waterfall pouring into a turquoise pool surrounded by trees",
+    "highlights": ["Turquoise swimming pools", "Rock jumping", "Shaded picnic areas"],
+    "bestTime": "Dry season, when the water is clearest"
+  },
+  {
+    "slug": "patar-beach",
+    "name": "Patar Beach",
+    "town": "Bolinao",
+    "category": "Nature",
+    "summary": "A long stretch of fine cream-white sand with calm water and quiet sunsets.",
+    "description": "Patar Beach is one of the longest white-sand beaches in Pangasinan. Its gentle waves and laid-back resorts make it a calm alternative to busier beaches, and it pairs well with a visit to the nearby lighthouse.",
+    "image": "/images/patar-beach.svg",
+    "imageAlt": "Illustration of a white-sand beach with a palm tree and calm blue water",
+    "highlights": ["Fine white sand", "Calm swimming water", "Near the lighthouse"],
+    "bestTime": "March to May"
+  },
+  {
+    "slug": "enchanted-cave",
+    "name": "Enchanted Cave",
+    "town": "Bolinao",
+    "category": "Nature",
+    "summary": "A limestone cave with a crystal-clear underground spring pool you can swim in.",
+    "description": "The Enchanted Cave in Bolinao hides a natural pool of clear spring water beneath limestone formations. Steps lead down into the cave, where soft lighting shows off the rock walls and the bright blue water.",
+    "image": "/images/enchanted-cave.svg",
+    "imageAlt": "Illustration of a cave opening above a glowing blue underground pool",
+    "highlights": ["Underground spring pool", "Limestone formations", "Easy access stairway"],
+    "bestTime": "Year-round"
+  }
+]

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9dbe8"/><stop offset="1" stop-color="#f4f6f8"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fa3b8"/><stop offset="1" stop-color="#0b4f6c"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#s)"/><path d="M0 320c150-220 300-260 420-260s260 80 380 260z" fill="#2f7d4f"/>
+<path d="M200 320c100-140 180-170 240-170s140 60 210 170z" fill="#3a8f5c"/>
+<rect y="310" width="800" height="190" fill="#c9b48a"/>
+<ellipse cx="260" cy="400" rx="190" ry="55" fill="#5fc7d6" stroke="#f4f6f8" stroke-width="10"/>
+<ellipse cx="590" cy="420" rx="150" ry="45" fill="#3fb0c4" stroke="#f4f6f8" stroke-width="10"/>
+<g stroke="#ffffff" stroke-width="7" fill="none" stroke-linecap="round" opacity=".85">
+<path d="M200 360c-15-25 15-35 0-60"/><path d="M260 355c-15-25 15-35 0-60"/><path d="M320 360c-15-25 15-35 0-60"/>
+<path d="M560 380c-15-25 15-35 0-60"/><path d="M620 380c-15-25 15-35 0-60"/></g></svg>

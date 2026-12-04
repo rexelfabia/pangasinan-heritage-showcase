@@ -1,0 +1,27 @@
+{
+  "name": "pangasinan-heritage-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pangasinan Heritage Digital Showcase - Nuxt 3 static site built with Atomic Design",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "generate:gh-pages": "nuxt build --preset github_pages"
+  },
+  "dependencies": {
+    "nuxt": "^3.21.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9",
+    "vue-tsc": "^3.3.14"
+  }
+}

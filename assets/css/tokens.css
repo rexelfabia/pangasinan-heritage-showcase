@@ -1,0 +1,91 @@
+/* =========================================================
+   ATOM: Color, Typography & Spacing Tokens
+   The single source of truth for every visual value.
+   Components never hard-code colors or sizes; they use these.
+   Contrast ratios are measured against the paired background
+   and meet WCAG 2.1 AA (4.5:1 normal text, 3:1 large text/UI).
+   ========================================================= */
+:root {
+  /* ---- Brand colors (inspired by Pangasinan's sea, sand and sun) ---- */
+  --color-primary-900: #062f42;  /* Deep Lingayen Gulf */
+  --color-primary-700: #0b4f6c;  /* Primary brand — white text 8.9:1 */
+  --color-primary-500: #157a9e;  /* Links on white — 4.9:1 */
+  --color-primary-100: #e3f2f8;  /* Tinted surfaces */
+
+  --color-accent-500: #f2b441;   /* Sunset gold — use with dark text only */
+  --color-accent-700: #8a5a00;   /* Gold text on white — 5.9:1 */
+
+  --color-neutral-900: #1b2430;  /* Body text — 15.6:1 on white */
+  --color-neutral-700: #4a5563;  /* Secondary text — 7.6:1 on white */
+  --color-neutral-300: #c9d1da;  /* Borders */
+  --color-neutral-100: #f4f6f8;  /* Page background alt */
+  --color-neutral-0: #ffffff;
+
+  /* Focus ring (WCAG 1.4.11 needs 3:1 against the background):
+     navy on light surfaces (14:1 on white); dark sections override it
+     with gold (7.6:1 on primary-900, 4.8:1 on primary-700). */
+  --color-focus: var(--color-primary-900);
+  --color-focus-on-dark: var(--color-accent-500);
+  --color-danger-700: #a4262c;
+
+  /* ---- Semantic aliases (what components actually reference) ---- */
+  --color-bg: var(--color-neutral-0);
+  --color-bg-alt: var(--color-neutral-100);
+  --color-text: var(--color-neutral-900);
+  --color-text-muted: var(--color-neutral-700);
+  --color-link: var(--color-primary-500);
+  --color-border: var(--color-neutral-300);
+
+  /* ---- Typography: system font stack = 0 KB of font downloads ---- */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+
+  /* Fluid type scale: grows smoothly from 360px to 1280px viewports */
+  --text-xs: 0.8125rem;                                   /* 13px  */
+  --text-sm: 0.875rem;                                    /* 14px  */
+  --text-base: 1rem;                                      /* 16px  */
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);  /* 18-20 */
+  --text-xl: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);    /* 20-26 */
+  --text-2xl: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem);     /* 24-36 */
+  --text-3xl: clamp(2rem, 1.5rem + 2.4vw, 3.5rem);        /* 32-56 */
+
+  --leading-tight: 1.2;
+  --leading-normal: 1.6;
+
+  /* ---- Spacing (4px base) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  /* ---- Shape & depth ---- */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgb(6 47 66 / 0.08);
+  --shadow-md: 0 4px 16px rgb(6 47 66 / 0.12);
+
+  /* ---- Layout ---- */
+  --container-max: 72rem;   /* 1152px */
+  --tap-target: 2.75rem;    /* 44px minimum touch target */
+
+  /* ---- Motion ---- */
+  --duration-fast: 150ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Breakpoints (documented here; CSS variables cannot be used inside @media):
+     sm  40rem  /  640px  — large phones, small tablets
+     md  48rem  /  768px  — tablets: navigation switches to inline
+     lg  64rem  / 1024px  — desktop */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+  }
+}
