@@ -4,7 +4,7 @@
 **Student Name:** Rexel Fabia
 **Selected Framework:** Nuxt 3 (Vue 3), Static Site Generation
 
-**Live Website:** [https://YOUR-GITHUB-USERNAME.github.io/pangasinan-heritage-showcase/](https://YOUR-GITHUB-USERNAME.github.io/pangasinan-heritage-showcase/)
+**Live Website:** [https://rexelfabia.github.io/pangasinan-heritage-showcase/](https://rexelfabia.github.io/pangasinan-heritage-showcase/)
 
 A mobile-first, accessible static website that promotes the heritage sites of Pangasinan, including the Hundred Islands of Alaminos, Cape Bolinao Lighthouse and Balungao Hot Spring. It is built with Nuxt 3, organized using Brad Frost's Atomic Design methodology, and deployed to GitHub Pages as static files (JAMstack).
 
